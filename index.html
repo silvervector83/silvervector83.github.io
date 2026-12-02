@@ -1,0 +1,1453 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧姜姓爰砚频_欧姜姓爰砚频视频平台_欧姜姓爰砚频原创内容社区</title>
+<meta name="description" content="欧姜姓爰砚频官方网站，专注原创视频内容与创作者社区，提供高清正版内容、深度专题与行业观察，打造值得信赖的品牌内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c2b3a'/%3E%3Cpath d='M18 20 L46 32 L18 44 Z' fill='%23ff7a3d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16202b;
+  --ink-2:#3b4a5a;
+  --muted:#6b7a8c;
+  --line:#dfe6ee;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#ff7a3d;
+  --accent-deep:#e85f22;
+  --accent-soft:#fff1e8;
+  --navy:#1c2b3a;
+  --radius:14px;
+  --sticky-h:104px;
+  --shadow:0 8px 26px rgba(22,32,43,.08);
+  --shadow-lg:0 18px 44px rgba(22,32,43,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--sticky-h) + 12px);}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{margin:0;line-height:1.32;font-weight:800;letter-spacing:.2px;}
+p{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* ---------- sticky stack: notice + header ---------- */
+.sticky-stack{position:sticky;top:0;z-index:70;}
+.notice-bar{
+  background:linear-gradient(90deg,var(--navy),#27405a 55%,#31506e);
+  color:#eaf1f8;
+  font-size:13.5px;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;min-height:40px;padding-top:6px;padding-bottom:6px;}
+.notice-tag{
+  flex:0 0 auto;background:var(--accent);color:#20140c;font-weight:800;
+  font-size:11.5px;letter-spacing:.5px;padding:2px 8px;border-radius:5px;
+}
+.notice-list{display:flex;gap:26px;overflow:hidden;flex:1 1 auto;min-width:0;}
+.notice-list li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.95;}
+.notice-list b{color:#ffc9ac;font-weight:700;}
+.notice-time{flex:0 0 auto;font-size:12px;color:#b9cadd;}
+@media(max-width:860px){.notice-list li:nth-child(n+2){display:none;}.notice-time{display:none;}}
+
+.site-header{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;letter-spacing:.4px;flex:0 0 auto;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:var(--navy);display:grid;place-items:center;}
+.logo-mark svg{width:18px;height:18px;}
+.logo small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:1.2px;}
+.nav{display:flex;gap:4px;margin-left:8px;flex:1 1 auto;}
+.nav a{
+  font-size:14.5px;font-weight:600;color:var(--ink-2);
+  padding:8px 11px;border-radius:8px;transition:.18s;
+}
+.nav a:hover{background:var(--accent-soft);color:var(--accent-deep);}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:190px;padding:9px 34px 9px 12px;border-radius:9px;border:1px solid var(--line);
+  background:#f4f7fa;font-size:13.5px;color:var(--ink);outline:none;transition:.2s;
+}
+.search-box input:focus{width:230px;border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(255,122,61,.14);}
+.search-box button{
+  position:absolute;right:4px;width:28px;height:28px;border:0;border-radius:7px;
+  background:transparent;color:var(--muted);display:grid;place-items:center;
+}
+.search-box button:hover{color:var(--accent-deep);background:var(--accent-soft);}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);padding:8px;font-size:13px;display:none;z-index:80;
+}
+.search-hint.show{display:block;}
+.search-hint p{color:var(--muted);padding:4px 6px 8px;font-size:12.5px;}
+.search-hint a{display:block;padding:7px 8px;border-radius:7px;color:var(--ink-2);}
+.search-hint a:hover{background:var(--accent-soft);color:var(--accent-deep);}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:10px;font-weight:700;font-size:14px;border:1px solid transparent;
+  padding:10px 18px;transition:.18s;
+}
+.btn-primary{background:var(--accent);color:#1d120a;}
+.btn-primary:hover{background:var(--accent-deep);color:#fff;transform:translateY(-1px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent-deep);}
+.btn-sm{padding:7px 13px;font-size:13px;border-radius:8px;}
+.burger{display:none;width:40px;height:40px;border-radius:9px;border:1px solid var(--line);background:#fff;place-items:center;}
+.burger span{display:block;width:17px;height:2px;background:var(--ink);border-radius:2px;position:relative;}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:17px;height:2px;background:var(--ink);border-radius:2px;}
+.burger span::before{top:-5px;}
+.burger span::after{top:5px;}
+@media(max-width:980px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px 22px 16px;flex-direction:column;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:11px 8px;border-radius:8px;}
+  .burger{display:grid;}
+  .site-header .wrap{position:relative;flex-wrap:nowrap;}
+  .head-tools .search-box input{width:140px;}
+  .head-tools .btn-primary{display:none;}
+}
+@media(max-width:560px){
+  .head-tools .search-box{display:none;}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  background:radial-gradient(1200px 520px at 82% -10%,#1e3850 0%,transparent 60%),
+             linear-gradient(160deg,#1c2b3a 0%,#16202b 58%,#101820 100%);
+  color:#eef4fa;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,122,61,.22),transparent 70%);
+  pointer-events:none;
+}
+.hero .wrap{padding-top:56px;padding-bottom:64px;position:relative;z-index:2;}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:44px;align-items:center;}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:1.4px;
+  color:#ffc9ac;border:1px solid rgba(255,201,172,.35);padding:5px 12px;border-radius:999px;margin-bottom:20px;
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{font-size:clamp(30px,4.2vw,52px);letter-spacing:1px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{margin-top:16px;font-size:16px;color:#c3d2e1;max-width:33em;}
+.hero-intro{margin-top:18px;font-size:14.5px;color:#9fb3c7;max-width:36em;border-left:3px solid rgba(255,122,61,.6);padding-left:14px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.hero-actions .btn-ghost{background:transparent;border-color:rgba(255,255,255,.28);color:#e9f1f9;}
+.hero-actions .btn-ghost:hover{border-color:var(--accent);color:var(--accent);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px;border-top:1px solid rgba(255,255,255,.13);padding-top:22px;}
+.hero-stats dt{font-size:12px;color:#8ea4ba;letter-spacing:.6px;}
+.hero-stats dd{margin:4px 0 0;font-size:24px;font-weight:900;color:#fff;font-variant-numeric:tabular-nums;}
+.hero-stats dd span{font-size:13px;font-weight:600;color:#9fb3c7;margin-left:2px;}
+.hero-visual{position:relative;}
+.hero-frame{
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.14);background:#0c141c;
+}
+.hero-frame svg{width:100%;height:auto;aspect-ratio:16/11;}
+.hero-badge{
+  position:absolute;left:-18px;bottom:26px;background:#fff;color:var(--ink);
+  border-radius:12px;padding:12px 16px;box-shadow:var(--shadow-lg);font-size:12.5px;line-height:1.5;max-width:210px;
+}
+.hero-badge b{display:block;font-size:14px;margin-bottom:2px;color:var(--accent-deep);}
+.hero-badge small{color:var(--muted);}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-badge{left:12px;bottom:12px;}
+  .hero .wrap{padding-top:38px;padding-bottom:46px;}
+}
+
+/* ---------- section shells ---------- */
+.section{padding:62px 0;}
+.section.tight{padding:48px 0;}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px;}
+.sec-head .kicker{
+  font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--accent-deep);
+  text-transform:uppercase;margin-bottom:8px;
+}
+.sec-head h2{font-size:clamp(22px,2.6vw,31px);}
+.sec-head p{color:var(--muted);font-size:14.5px;margin-top:8px;max-width:44em;}
+.sec-more{font-size:13.5px;font-weight:700;color:var(--accent-deep);border-bottom:1.5px solid rgba(255,122,61,.4);padding-bottom:3px;white-space:nowrap;}
+.sec-more:hover{border-color:var(--accent);}
+
+/* ---------- focus content (feature + list) ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;}
+.feature-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.feature-card .cover{position:relative;}
+.feature-card .cover svg{width:100%;height:auto;aspect-ratio:16/9;}
+.cover-play{
+  position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(16,24,32,.76);color:#fff;font-size:12.5px;font-weight:700;
+  padding:6px 12px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.cover-play i{width:0;height:0;border-left:8px solid var(--accent);border-top:5px solid transparent;border-bottom:5px solid transparent;display:inline-block;}
+.feature-body{padding:20px 22px 22px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:11px;}
+.tag{
+  font-size:11.5px;font-weight:700;color:var(--accent-deep);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;letter-spacing:.3px;
+}
+.tag.gray{background:#eef2f7;color:var(--ink-2);}
+.feature-body h3{font-size:20px;}
+.feature-body p{color:var(--ink-2);font-size:14px;margin-top:9px;}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:14px;font-size:12.5px;color:var(--muted);}
+.meta-row b{color:var(--ink-2);font-weight:700;}
+.act-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+.act{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:8px;padding:6px 11px;font-size:12.5px;font-weight:700;color:var(--ink-2);transition:.16s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent-deep);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-deep);}
+.act.saved{background:#eaf3ff;border-color:#7fb1ff;color:#1f6fdc;}
+.act svg{width:14px;height:14px;}
+
+.rec-list{display:flex;flex-direction:column;gap:14px;}
+.rec-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 17px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;transition:.18s;
+}
+.rec-item:hover{border-color:#ffc4a6;box-shadow:0 10px 24px rgba(255,122,61,.1);transform:translateY(-2px);}
+.rec-item h3{font-size:15.5px;}
+.rec-item p{font-size:13px;color:var(--muted);margin-top:6px;}
+.rec-item .num{
+  font-size:19px;font-weight:900;color:#e3eaf2;font-variant-numeric:tabular-nums;line-height:1;
+}
+@media(max-width:860px){.focus-grid{grid-template-columns:1fr;}}
+
+/* ---------- trending video list ---------- */
+.video-list{display:flex;flex-direction:column;gap:16px;}
+.video-row{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;
+  display:grid;grid-template-columns:minmax(0,1fr) 152px;gap:20px;align-items:center;transition:.2s;
+}
+.video-row:hover{border-color:#ffc4a6;box-shadow:var(--shadow);}
+.video-row h3{font-size:16.5px;}
+.video-row h3 a:hover{color:var(--accent-deep);}
+.video-row p{font-size:13.5px;color:var(--muted);margin-top:7px;}
+.video-row .meta-row{margin-top:11px;}
+.video-thumb{border-radius:10px;overflow:hidden;border:1px solid var(--line);}
+.video-thumb svg{width:100%;height:auto;aspect-ratio:16/10;}
+@media(max-width:760px){
+  .video-row{grid-template-columns:1fr;}
+  .video-thumb{order:-1;max-width:100%;}
+}
+
+/* ---------- topic / special ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.22s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.topic-card .tcover svg{width:100%;height:auto;aspect-ratio:16/8;}
+.topic-body{padding:18px 19px 20px;display:flex;flex-direction:column;gap:12px;flex:1 1 auto;}
+.topic-body h3{font-size:17px;}
+.topic-body .desc{font-size:13.5px;color:var(--muted);}
+.status{
+  align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.4px;
+  padding:3px 9px;border-radius:999px;background:#eef7ee;color:#2f7d43;
+}
+.status.hot{background:#ffeee6;color:var(--accent-deep);}
+.status.wait{background:#eef2f7;color:var(--ink-2);}
+.topic-items{border-top:1px dashed var(--line);padding-top:11px;display:flex;flex-direction:column;gap:8px;}
+.topic-items li{font-size:13px;color:var(--ink-2);display:flex;gap:8px;}
+.topic-items li::before{content:"·";color:var(--accent);font-weight:900;}
+@media(max-width:900px){.topic-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.topic-grid{grid-template-columns:1fr;}}
+
+/* ---------- authors ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start;transition:.2s;
+}
+.author-card:hover{border-color:#ffc4a6;box-shadow:var(--shadow);}
+.avatar{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;
+  font-size:22px;color:#fff;letter-spacing:1px;flex:0 0 auto;
+}
+.author-card h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.author-card h3 .role{font-size:11.5px;font-weight:700;color:var(--accent-deep);background:var(--accent-soft);padding:2px 7px;border-radius:5px;}
+.author-card .field{font-size:12.5px;color:var(--muted);margin-top:4px;}
+.author-card .bio{font-size:13px;color:var(--ink-2);margin-top:9px;}
+.author-nums{display:flex;gap:16px;margin-top:11px;font-size:12.5px;color:var(--muted);}
+.author-nums b{color:var(--ink);font-size:14px;font-weight:800;margin-right:3px;font-variant-numeric:tabular-nums;}
+.author-actions{margin-top:12px;}
+@media(max-width:760px){.author-grid{grid-template-columns:1fr;}}
+
+/* ---------- review / comments ---------- */
+.review-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;}
+.review-list{display:flex;flex-direction:column;gap:14px;}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:15px 18px;
+}
+.review:nth-child(even){border-left-color:#4b7bb5;}
+.review-head{display:flex;align-items:center;gap:10px;margin-bottom:7px;}
+.review-head .a-small{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;color:#fff;flex:0 0 auto;}
+.review-head b{font-size:13.5px;}
+.review-head span{font-size:11.5px;color:var(--muted);margin-left:auto;}
+.stars{font-size:12px;color:var(--accent);letter-spacing:1px;}
+.review p{font-size:13.5px;color:var(--ink-2);}
+.review .r-tag{margin-top:8px;display:inline-block;font-size:11.5px;color:var(--muted);background:#f2f5f9;border-radius:5px;padding:2px 8px;}
+.score-panel{
+  background:var(--navy);color:#e8f0f8;border-radius:var(--radius);padding:26px 24px;align-self:start;
+}
+.score-panel h3{font-size:15px;color:#b9cadd;font-weight:700;letter-spacing:1px;}
+.score-big{font-size:52px;font-weight:900;line-height:1.1;margin-top:8px;color:#fff;font-variant-numeric:tabular-nums;}
+.score-big small{font-size:16px;font-weight:600;color:#8ea4ba;}
+.score-bars{margin-top:18px;display:flex;flex-direction:column;gap:10px;}
+.score-bar{display:grid;grid-template-columns:52px minmax(0,1fr) 34px;gap:9px;align-items:center;font-size:12px;color:#a9bccd;}
+.score-bar i{display:block;height:6px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden;}
+.score-bar i b{display:block;height:100%;background:var(--accent);border-radius:4px;}
+@media(max-width:860px){.review-wrap{grid-template-columns:1fr;}}
+
+/* ---------- insights / analysis ---------- */
+.analysis{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 36px;box-shadow:var(--shadow);}
+.analysis > p.lead{font-size:15px;color:var(--ink-2);}
+.analysis h3{font-size:19px;margin-top:26px;padding-left:14px;position:relative;}
+.analysis h3::before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:3px;background:var(--accent);}
+.analysis p{font-size:14.5px;color:var(--ink-2);margin-top:10px;}
+.analysis .note{
+  margin-top:22px;background:#f4f8fc;border:1px dashed #c9d9e8;border-radius:10px;padding:14px 16px;
+  font-size:13px;color:var(--ink-2);
+}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px;}
+.duo .box{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:16px 18px;}
+.duo .box h4{font-size:14.5px;margin-bottom:6px;}
+.duo .box p{font-size:13px;margin-top:0;color:var(--muted);}
+@media(max-width:760px){.analysis{padding:24px 20px;}.duo{grid-template-columns:1fr;}}
+
+/* ---------- news / partners / faq ---------- */
+.two-col{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;}
+.news-list{display:flex;flex-direction:column;}
+.news-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);}
+.news-item time{font-size:12.5px;color:var(--muted);font-weight:600;padding-top:3px;}
+.news-item h3{font-size:15px;}
+.news-item p{font-size:13px;color:var(--muted);margin-top:4px;}
+.partner-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 14px;
+  display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700;color:var(--ink-2);transition:.18s;
+}
+.partner:hover{border-color:#ffc4a6;color:var(--accent-deep);transform:translateY(-2px);}
+.partner i{width:26px;height:26px;border-radius:7px;display:block;flex:0 0 auto;}
+.faq{display:flex;flex-direction:column;gap:10px;margin-top:6px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 16px;transition:.18s;
+}
+.faq details[open]{border-color:#ffc4a6;box-shadow:0 8px 20px rgba(255,122,61,.08);}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:14.5px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent-deep);font-weight:900;font-size:16px;flex:0 0 auto;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{font-size:13.5px;color:var(--ink-2);margin-top:9px;border-top:1px dashed var(--line);padding-top:9px;}
+@media(max-width:860px){.two-col{grid-template-columns:1fr;gap:28px;}}
+
+/* ---------- submit / cta ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1c2b3a,#27405a 62%,#3a5a7c);color:#eef4fa;
+  border-radius:18px;padding:40px 38px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:center;
+}
+.cta-band h2{font-size:clamp(21px,2.4vw,28px);color:#fff;}
+.cta-band p{color:#b3c6d8;font-size:14px;margin-top:9px;max-width:42em;}
+@media(max-width:760px){.cta-band{grid-template-columns:1fr;padding:28px 24px;}}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101820;color:#9fb0c2;padding:52px 0 26px;font-size:13.5px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+.foot-brand .logo{color:#fff;}
+.foot-brand p{margin-top:14px;color:#7f93a8;font-size:13px;max-width:26em;}
+.foot-col h4{font-size:13px;color:#fff;letter-spacing:1px;margin-bottom:13px;}
+.foot-col a{display:block;padding:5px 0;color:#8ea2b7;font-size:13px;}
+.foot-col a:hover{color:var(--accent);}
+.foot-bottom{
+  margin-top:34px;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;font-size:12.5px;color:#6d8298;
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+/* ---------- to top + toast + modal ---------- */
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:12px;border:0;
+  background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.24s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none;}
+.to-top:hover{background:var(--accent);color:#1d120a;}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,16px);background:#16202b;color:#fff;
+  padding:11px 20px;border-radius:10px;font-size:13.5px;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.24s;z-index:120;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,20,28,.58);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:20px;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;width:100%;max-width:520px;box-shadow:var(--shadow-lg);
+  overflow:hidden;animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-head{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.modal-head h3{font-size:17px;}
+.modal-close{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:16px;line-height:1;}
+.modal-close:hover{border-color:var(--accent);color:var(--accent-deep);}
+.modal-body{padding:20px 22px 24px;}
+.modal-body p{font-size:13.5px;color:var(--ink-2);}
+.modal-body textarea,.modal-body input{
+  width:100%;margin-top:12px;border:1px solid var(--line);border-radius:9px;padding:10px 12px;
+  font-size:13.5px;font-family:inherit;background:#f7f9fc;outline:none;resize:vertical;
+}
+.modal-body textarea:focus,.modal-body input:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(255,122,61,.12);}
+.modal-body .btn{margin-top:16px;width:100%;}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+.share-row .btn{flex:1 1 100px;width:auto;margin-top:0;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-stack">
+  <div class="notice-bar" role="region" aria-label="平台公告">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <ul class="notice-list">
+        <li><b>新增</b>「冬日手作取暖器物」专题上线，收录 12 支高清原创短片</li>
+        <li><b>更新</b>创作者扶持计划第二期开放报名，投稿入口已开启</li>
+        <li><b>说明</b>平台内容生态升级，评论区新增精选短评展示</li>
+      </ul>
+      <span class="notice-time">2026 / 12 / 01</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="欧姜姓爰砚频官方网站首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6 5 L20 12 L6 19 Z" fill="#ff7a3d"/></svg>
+        </span>
+        <span>欧姜姓爰砚频<small>视频品牌官网</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button" aria-label="搜索">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          </button>
+          <div class="search-hint" id="searchHint" aria-live="polite"></div>
+        </div>
+        <a class="btn btn-primary btn-sm" href="#submit">投稿入口</a>
+        <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 hero -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-eyebrow"><i></i>欧姜姓爰砚频 · 官方网站</div>
+          <h1>欧姜姓爰砚频<em>视频品牌官网</em></h1>
+          <p class="hero-lead">以原创视频记录真实的创作现场，用专业的内容生态连接创作者与观众。</p>
+          <p class="hero-intro">作为持续深耕图文与影像领域的视频品牌平台，我们专注高清正版内容的生产与传播，为创作者提供稳定、值得信赖的成长土壤，也为企业搭建有温度的官方发布窗口，让每一支短片都被认真看见。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#focus">观看焦点内容</a>
+            <a class="btn btn-ghost" href="#submit">成为创作者</a>
+            <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>累计原创视频</dt><dd data-count="12680">12,680<span>支</span></dd></div>
+            <div><dt>入驻创作者</dt><dd data-count="3200">3,200<span>+</span></dd></div>
+            <div><dt>月度播放量</dt><dd data-count="8600">8,600<span>万</span></dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <svg viewBox="0 0 640 440" role="img" aria-label="欧姜姓爰砚频首屏主视觉：夜色工作室里的剪辑台与多屏画面">
+              <defs>
+                <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#16202b"/><stop offset="1" stop-color="#2c4664"/>
+                </linearGradient>
+                <linearGradient id="hsc" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#ffb27a"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="440" fill="url(#hbg)"/>
+              <circle cx="520" cy="72" r="120" fill="#ff7a3d" opacity="0.12"/>
+              <circle cx="92" cy="380" r="150" fill="#4b7bb5" opacity="0.16"/>
+              <rect x="52" y="74" width="316" height="188" rx="10" fill="#0d151d" stroke="#3a5570"/>
+              <rect x="64" y="86" width="292" height="164" rx="6" fill="url(#hsc)" opacity="0.86"/>
+              <path d="M200 138 L200 198 L250 168 Z" fill="#16202b" opacity="0.85"/>
+              <rect x="52" y="278" width="150" height="94" rx="8" fill="#1d2f42" stroke="#3a5570"/>
+              <rect x="216" y="278" width="150" height="94" rx="8" fill="#1d2f42" stroke="#3a5570"/>
+              <rect x="64" y="290" width="126" height="12" rx="4" fill="#5b7c9c" opacity="0.7"/>
+              <rect x="64" y="312" width="92" height="9" rx="4" fill="#3d5a77"/>
+              <rect x="64" y="330" width="110" height="9" rx="4" fill="#3d5a77"/>
+              <rect x="228" y="290" width="126" height="12" rx="4" fill="#7a96b3" opacity="0.7"/>
+              <rect x="228" y="312" width="70" height="9" rx="4" fill="#3d5a77"/>
+              <rect x="228" y="330" width="104" height="9" rx="4" fill="#3d5a77"/>
+              <rect x="390" y="120" width="198" height="130" rx="10" fill="#12202e" stroke="#3a5570"/>
+              <path d="M404 214 L448 168 L482 196 L518 152 L574 214 Z" fill="#2f5170"/>
+              <circle cx="440" cy="158" r="14" fill="#ffb27a" opacity="0.85"/>
+              <rect x="390" y="272" width="198" height="8" rx="4" fill="#2c4664"/>
+              <rect x="390" y="292" width="150" height="8" rx="4" fill="#2c4664"/>
+              <rect x="390" y="312" width="174" height="8" rx="4" fill="#2c4664"/>
+              <rect x="390" y="344" width="92" height="30" rx="15" fill="#ff7a3d"/>
+              <text x="416" y="364" font-size="14" font-family="sans-serif" font-weight="700" fill="#1d120a">PLAY</text>
+            </svg>
+          </div>
+          <div class="hero-badge">
+            <b>本周精选 · 创作幕后</b>
+            《一支短片的 47 次重剪》完整记录了一支原创视频从脚本到成片的全过程。
+            <small>官方发布 · 高清正版</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 focus -->
+  <section class="section" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Focus · 焦点内容</div>
+          <h2>欧姜姓爰砚频焦点推荐：本期值得完整看完的原创短片</h2>
+          <p>由编辑部与社区共同挑选，聚焦真实创作现场与在地生活细节，均可在官网高清观看。</p>
+        </div>
+        <a class="sec-more" href="#videos">查看热门视频 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="feature-card">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="焦点视频封面：清晨厨房里的一双手正在揉制面团">
+              <defs>
+                <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f3d9bd"/><stop offset="1" stop-color="#c98b55"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#f1)"/>
+              <circle cx="150" cy="110" r="86" fill="#fff2e0" opacity="0.55"/>
+              <rect x="70" y="216" width="500" height="18" rx="9" fill="#8a5a33" opacity="0.5"/>
+              <ellipse cx="250" cy="210" rx="104" ry="26" fill="#f8ead7"/>
+              <path d="M180 208 Q210 150 250 152 Q292 154 318 208 Z" fill="#fbf2e6"/>
+              <path d="M210 176 Q250 158 292 178" stroke="#d9b58d" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <rect x="400" y="118" width="152" height="96" rx="8" fill="#fff6ea" opacity="0.85"/>
+              <rect x="414" y="134" width="98" height="9" rx="4" fill="#c98b55"/>
+              <rect x="414" y="154" width="124" height="8" rx="4" fill="#e2cbb2"/>
+              <rect x="414" y="172" width="80" height="8" rx="4" fill="#e2cbb2"/>
+              <circle cx="512" cy="236" r="20" fill="#ff7a3d"/>
+            </svg>
+            <span class="cover-play"><i></i>12:38 · 高清</span>
+          </div>
+          <div class="feature-body">
+            <div class="tag-row"><span class="tag">日常记录</span><span class="tag gray">美食烹饪</span><span class="tag gray">慢生活</span></div>
+            <h3>一碗面的清晨：从揉面到出锅的 12 分钟</h3>
+            <p>没有旁白，只有案板声与窗外的鸟叫。创作者在自家小厨房里，用一镜到底记录了一次普通而完整的早餐准备，把日常里的耐心拍得具体。</p>
+            <div class="meta-row">
+              <span>作者 <b>姜岸</b></span><span>播放 <b>128.4万</b></span><span>点赞 <b>9,240</b></span><span>收藏 <b>3,180</b></span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-like="9240">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9zM7 11l4.2-7.2a2 2 0 013.4 2.1L13 10h5.4a2 2 0 011.96 2.4l-1.3 6A2 2 0 0117.1 20H7"/></svg>
+                <span class="like-num">9,240</span>
+              </button>
+              <button class="act save-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7c0 4.9-7 9.3-7 9.3z"/></svg>
+                <span class="save-text">收藏</span>
+              </button>
+              <button class="act copy-btn" type="button" data-title="一碗面的清晨">复制链接</button>
+              <button class="act comment-btn" type="button">写评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="rec-list">
+          <article class="rec-item">
+            <div>
+              <h3><a href="#videos">在旧城骑楼里找到一间开灯到深夜的修表铺</a></h3>
+              <p>城市探索 · 作者 苏未 · 播放 86.2万 · 标签：在地文化 / 人物访谈</p>
+            </div>
+            <div class="num">01</div>
+          </article>
+          <article class="rec-item">
+            <div>
+              <h3><a href="#videos">三分钟讲清楚：一支口播视频的布光是怎么搭的</a></h3>
+              <p>教程干货 · 作者 陆一白 · 播放 64.7万 · 标签：实用技巧 / 创作幕后</p>
+            </div>
+            <div class="num">02</div>
+          </article>
+          <article class="rec-item">
+            <div>
+              <h3><a href="#videos">把旧毛衣改成手提袋，一次不算成功的 DIY 记录</a></h3>
+              <p>手作DIY · 作者 迟禾 · 播放 41.3万 · 标签：兴趣同好 / 真实记录</p>
+            </div>
+            <div class="num">03</div>
+          </article>
+          <article class="rec-item">
+            <div>
+              <h3><a href="#videos">凌晨四点的菜市场，和一位卖了二十年豆腐的摊主</a></h3>
+              <p>人物访谈 · 作者 姜岸 · 播放 39.8万 · 标签：城市探索 / 情感故事</p>
+            </div>
+            <div class="num">04</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 videos -->
+  <section class="section alt" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Hot · 热门视频</div>
+          <h2>欧姜姓爰砚频热门视频：社区正在观看的内容</h2>
+          <p>按近期播放与互动综合排序，每周更新，重点条目提供高清封面预览。</p>
+        </div>
+        <a class="sec-more" href="#topics">进入专题企划 →</a>
+      </div>
+
+      <div class="video-list">
+        <article class="video-row">
+          <div>
+            <div class="tag-row"><span class="tag">行业观察</span><span class="tag gray">深度解析</span></div>
+            <h3><a href="#analysis">短内容之后：欧姜姓爰砚频如何理解“看得完”的视频</a></h3>
+            <p>从完播率、收藏行为与评论长度三个维度，拆解观众真正愿意看完的内容具备哪些共同点，并给出可执行的结构建议。</p>
+            <div class="meta-row">
+              <span>作者 <b>砚声编辑部</b></span><span>播放 <b>212.6万</b></span><span>点赞 <b>1.8万</b></span><span>收藏 <b>9,640</b></span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-like="18000">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9zM7 11l4.2-7.2a2 2 0 013.4 2.1L13 10h5.4a2 2 0 011.96 2.4l-1.3 6A2 2 0 0117.1 20H7"/></svg>
+                <span class="like-num">18,000</span>
+              </button>
+              <button class="act save-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7c0 4.9-7 9.3-7 9.3z"/></svg>
+                <span class="save-text">收藏</span>
+              </button>
+              <button class="act share-btn" type="button" data-title="短内容之后：欧姜姓爰砚频如何理解看得完的视频">分享</button>
+            </div>
+          </div>
+          <div class="video-thumb">
+            <svg viewBox="0 0 320 200" role="img" aria-label="热门视频封面：数据曲线与播放进度条构成的排版画面">
+              <rect width="320" height="200" fill="#1c2b3a"/>
+              <rect x="0" y="0" width="320" height="200" fill="url(#g1)" opacity="0.2"/>
+              <polyline points="20,150 70,124 118,138 166,92 214,104 262,62 300,74" fill="none" stroke="#ff7a3d" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="300" cy="74" r="6" fill="#ffb27a"/>
+              <rect x="20" y="166" width="280" height="8" rx="4" fill="#33485e"/>
+              <rect x="20" y="166" width="188" height="8" rx="4" fill="#ff7a3d"/>
+              <rect x="20" y="26" width="90" height="10" rx="5" fill="#5b7c9c"/>
+              <rect x="20" y="48" width="56" height="8" rx="4" fill="#3d5a77"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <div>
+            <div class="tag-row"><span class="tag">教程干货</span><span class="tag gray">创作幕后</span></div>
+            <h3><a href="#videos">从 0 到 1 搭一个采访机位：三灯位与双机位的取舍</a></h3>
+            <p>以一次真实的小型采访为例，讲解在有限空间内如何确定主光位置，以及双机位剪辑时最容易忽略的音画同步问题。</p>
+            <div class="meta-row">
+              <span>作者 <b>陆一白</b></span><span>播放 <b>97.5万</b></span><span>点赞 <b>7,320</b></span><span>收藏 <b>4,510</b></span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-like="7320">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9zM7 11l4.2-7.2a2 2 0 013.4 2.1L13 10h5.4a2 2 0 011.96 2.4l-1.3 6A2 2 0 0117.1 20H7"/></svg>
+                <span class="like-num">7,320</span>
+              </button>
+              <button class="act save-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7c0 4.9-7 9.3-7 9.3z"/></svg>
+                <span class="save-text">收藏</span>
+              </button>
+              <button class="act share-btn" type="button" data-title="从0到1搭一个采访机位">分享</button>
+            </div>
+          </div>
+          <div class="video-thumb">
+            <svg viewBox="0 0 320 200" role="img" aria-label="热门视频封面：摄影棚内三盏灯的布光示意图">
+              <rect width="320" height="200" fill="#f2f5f9"/>
+              <circle cx="70" cy="66" r="30" fill="#ffd2b4"/>
+              <circle cx="70" cy="66" r="13" fill="#ff7a3d"/>
+              <circle cx="252" cy="70" r="26" fill="#d5e4f3"/>
+              <circle cx="252" cy="70" r="11" fill="#4b7bb5"/>
+              <circle cx="160" cy="150" r="22" fill="#1c2b3a"/>
+              <path d="M96 80 L142 138 M226 84 L178 136" stroke="#9db4ca" stroke-width="3" stroke-dasharray="6 6"/>
+              <rect x="128" y="30" width="64" height="10" rx="5" fill="#c3d2e1"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <div>
+            <div class="tag-row"><span class="tag">城市探索</span><span class="tag gray">在地文化</span></div>
+            <h3><a href="#videos">沿着旧河道走一天：老码头、旧仓库与新的咖啡店</a></h3>
+            <p>用一条 6 公里的步行路线串联城市更新中的旧与新建筑，采访了三位在原址生活多年的居民，记录他们的日常变化。</p>
+            <div class="meta-row">
+              <span>作者 <b>苏未</b></span><span>播放 <b>85.1万</b></span><span>点赞 <b>6,180</b></span><span>收藏 <b>2,940</b></span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-like="6180">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9zM7 11l4.2-7.2a2 2 0 013.4 2.1L13 10h5.4a2 2 0 011.96 2.4l-1.3 6A2 2 0 0117.1 20H7"/></svg>
+                <span class="like-num">6,180</span>
+              </button>
+              <button class="act save-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7c0 4.9-7 9.3-7 9.3z"/></svg>
+                <span class="save-text">收藏</span>
+              </button>
+              <button class="act share-btn" type="button" data-title="沿着旧河道走一天">分享</button>
+            </div>
+          </div>
+          <div class="video-thumb">
+            <svg viewBox="0 0 320 200" role="img" aria-label="热门视频封面：河道、旧仓库与新开咖啡店的街景插画">
+              <rect width="320" height="200" fill="#dce9f2"/>
+              <rect x="0" y="132" width="320" height="68" fill="#8fb2c9"/>
+              <rect x="0" y="132" width="320" height="6" fill="#6f94ad"/>
+              <rect x="26" y="72" width="86" height="60" fill="#b7cad8"/>
+              <rect x="36" y="84" width="18" height="16" fill="#ffd2b4"/>
+              <rect x="66" y="84" width="18" height="16" fill="#ffd2b4"/>
+              <rect x="132" y="52" width="72" height="80" fill="#9fb9cd"/>
+              <path d="M132 52 L168 26 L204 52 Z" fill="#7d9cb3"/>
+              <rect x="230" y="88" width="66" height="44" fill="#e9d7c3"/>
+              <rect x="242" y="100" width="42" height="10" rx="3" fill="#ff7a3d"/>
+              <circle cx="286" cy="64" r="14" fill="#ffb27a" opacity="0.8"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <div>
+            <div class="tag-row"><span class="tag">亲子成长</span><span class="tag gray">生活方式</span></div>
+            <h3><a href="#videos">周末不出城：带孩子在阳台上做一次小型植物观察</a></h3>
+            <p>一份可复用的家庭观察清单，从播种到记录表格，教孩子用一支视频完成自己的第一次“观察报告”。</p>
+            <div class="meta-row">
+              <span>作者 <b>林小满</b></span><span>播放 <b>52.3万</b></span><span>点赞 <b>4,760</b></span><span>收藏 <b>3,120</b></span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-like="4760">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9zM7 11l4.2-7.2a2 2 0 013.4 2.1L13 10h5.4a2 2 0 011.96 2.4l-1.3 6A2 2 0 0117.1 20H7"/></svg>
+                <span class="like-num">4,760</span>
+              </button>
+              <button class="act save-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7c0 4.9-7 9.3-7 9.3z"/></svg>
+                <span class="save-text">收藏</span>
+              </button>
+              <button class="act share-btn" type="button" data-title="周末不出城">分享</button>
+            </div>
+          </div>
+          <div class="video-thumb">
+            <svg viewBox="0 0 320 200" role="img" aria-label="热门视频封面：阳台上的盆栽与儿童观察记录本">
+              <rect width="320" height="200" fill="#e8f1e6"/>
+              <rect x="0" y="150" width="320" height="50" fill="#cbdcc6"/>
+              <rect x="46" y="98" width="54" height="54" rx="6" fill="#cf8f5b"/>
+              <path d="M73 100 Q58 70 74 52 Q88 72 73 100" fill="#6ea36a"/>
+              <path d="M73 100 Q94 76 96 58" stroke="#6ea36a" stroke-width="5" fill="none"/>
+              <rect x="140" y="86" width="118" height="70" rx="6" fill="#fffaf0" stroke="#d9cbb4"/>
+              <rect x="154" y="102" width="74" height="7" rx="3" fill="#b8a98f"/>
+              <rect x="154" y="118" width="90" height="6" rx="3" fill="#d9cbb4"/>
+              <rect x="154" y="132" width="62" height="6" rx="3" fill="#d9cbb4"/>
+              <circle cx="284" cy="60" r="18" fill="#ffd77a"/>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 topics -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Series · 专题企划</div>
+          <h2>欧姜姓爰砚频专题企划：以主题为单位组织精品内容</h2>
+          <p>每期围绕一个具体命题策划，聚合纪录片、教程与访谈，形成可连续观看的内容单元。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="tcover">
+            <svg viewBox="0 0 400 200" role="img" aria-label="专题封面：冬日手作陶器与暖色台灯的工作台">
+              <rect width="400" height="200" fill="#efe0cd"/>
+              <rect x="0" y="146" width="400" height="54" fill="#d3b28c"/>
+              <ellipse cx="132" cy="140" rx="58" ry="16" fill="#b98a5b" opacity="0.4"/>
+              <path d="M96 138 Q96 82 132 82 Q168 82 168 138 Z" fill="#c98b55"/>
+              <rect x="240" y="52" width="12" height="86" fill="#8a5a33"/>
+              <path d="M252 52 L318 72 L252 96 Z" fill="#ffe3bf"/>
+              <circle cx="300" cy="150" r="22" fill="#ff7a3d" opacity="0.8"/>
+            </svg>
+          </div>
+          <div class="topic-body">
+            <span class="status hot">更新中 · 12 支</span>
+            <h3>冬日手作取暖器物</h3>
+            <p class="desc">从陶杯、毛毡到旧木修复，记录手作在日常中的温度，每支视频配一份材料清单。</p>
+            <ul class="topic-items">
+              <li>陶杯拉坯全流程：泥料与釉色选择</li>
+              <li>旧毛衣改造：一件过冬围巾的诞生</li>
+              <li>木器上蜡：修复一把旧木椅</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="tcover">
+            <svg viewBox="0 0 400 200" role="img" aria-label="专题封面：城市旧街巷与骑楼的俯视构图">
+              <rect width="400" height="200" fill="#cddced"/>
+              <rect x="0" y="120" width="400" height="80" fill="#9db4ca"/>
+              <rect x="36" y="52" width="98" height="68" fill="#e3e9f1"/>
+              <rect x="152" y="34" width="86" height="86" fill="#f0f4f9"/>
+              <rect x="256" y="62" width="112" height="58" fill="#dbe4ee"/>
+              <rect x="48" y="66" width="16" height="14" fill="#8fa7be"/>
+              <rect x="78" y="66" width="16" height="14" fill="#8fa7be"/>
+              <rect x="168" y="52" width="14" height="14" fill="#8fa7be"/>
+              <rect x="196" y="52" width="14" height="14" fill="#8fa7be"/>
+              <rect x="272" y="76" width="16" height="14" fill="#8fa7be"/>
+              <path d="M0 150 L400 150" stroke="#7d9cb3" stroke-width="4"/>
+              <circle cx="342" cy="40" r="16" fill="#ffb27a"/>
+            </svg>
+          </div>
+          <div class="topic-body">
+            <span class="status">已完成 · 8 支</span>
+            <h3>旧城的一百种走法</h3>
+            <p class="desc">步行城市更新现场，访谈原住民与店主，呈现城市变化中被忽略的细节。</p>
+            <ul class="topic-items">
+              <li>旧码头周边的三条步行路线</li>
+              <li>修表铺老板的一天</li>
+              <li>老仓库改造后的新空间</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="tcover">
+            <svg viewBox="0 0 400 200" role="img" aria-label="专题封面：创作者剪辑软件界面与时间线示意">
+              <rect width="400" height="200" fill="#1d2b3a"/>
+              <rect x="26" y="30" width="216" height="108" rx="6" fill="#121c26" stroke="#3a5570"/>
+              <rect x="40" y="44" width="130" height="8" rx="4" fill="#46617d"/>
+              <rect x="40" y="62" width="88" height="8" rx="4" fill="#33485e"/>
+              <rect x="40" y="80" width="160" height="8" rx="4" fill="#33485e"/>
+              <rect x="258" y="30" width="116" height="50" rx="6" fill="#24374a"/>
+              <rect x="258" y="88" width="116" height="50" rx="6" fill="#24374a"/>
+              <rect x="26" y="152" width="348" height="10" rx="5" fill="#33485e"/>
+              <rect x="26" y="152" width="158" height="10" rx="5" fill="#ff7a3d"/>
+              <rect x="170" y="170" width="86" height="8" rx="4" fill="#46617d"/>
+            </svg>
+          </div>
+          <div class="topic-body">
+            <span class="status wait">策划中 · 5 支</span>
+            <h3>一个人做视频的 30 天</h3>
+            <p class="desc">从选题、脚本到剪辑与发布，完整拆解独立创作者的真实工作流与踩坑记录。</p>
+            <ul class="topic-items">
+              <li>选题会：如何判断一个题目值得拍</li>
+              <li>脚本结构：从三幕到一分钟</li>
+              <li>发布之后：数据复盘怎么做</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 authors -->
+  <section class="section alt" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Creators · 创作者矩阵</div>
+          <h2>欧姜姓爰砚频创作者：来自不同领域的长期记录者</h2>
+          <p>他们以稳定的更新与专业的分工，构成了平台内容生态的骨骼。点击可查看作者档案。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar" style="background:#ff7a3d;">姜</div>
+          <div>
+            <h3>姜岸 <span class="role">签约创作者</span></h3>
+            <div class="field">擅长领域：日常记录 · 美食烹饪 · 人物访谈</div>
+            <p class="bio">在厨房与菜市场之间工作，坚持一镜到底的拍摄方式。擅长在没有旁白的情况下，用环境声与手部动作完成叙事，作品节奏缓慢但细节扎实。近两年持续拍摄普通人的日常劳动，认为真实比精致更值得被记住。</p>
+            <div class="author-nums"><span><b>86</b>作品</span><span><b>42.6万</b>粉丝</span></div>
+            <div class="author-actions">
+              <button class="act author-btn" type="button" data-name="姜岸" data-info="签约创作者，擅长日常记录与美食烹饪，坚持一镜到底，作品以真实劳动场景为主。">查看档案</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar" style="background:#4b7bb5;">陆</div>
+          <div>
+            <h3>陆一白 <span class="role">认证讲师</span></h3>
+            <div class="field">擅长领域：教程干货 · 创作幕后 · 实用技巧</div>
+            <p class="bio">影像技术类创作者，长期讲解布光、收音与剪辑流程。视频结构清晰，习惯先给结论再拆步骤，配套文字讲义在官网同步发布。他主张工具服务于表达，反对为了炫技而增加不必要的制作环节。</p>
+            <div class="author-nums"><span><b>124</b>作品</span><span><b>58.3万</b>粉丝</span></div>
+            <div class="author-actions">
+              <button class="act author-btn" type="button" data-name="陆一白" data-info="认证讲师，专注影像技术与剪辑流程教学，主张工具服务于表达。">查看档案</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar" style="background:#2f7d43;">苏</div>
+          <div>
+            <h3>苏未 <span class="role">城市观察者</span></h3>
+            <div class="field">擅长领域：城市探索 · 在地文化 · 深度测评</div>
+            <p class="bio">以步行方式记录城市变化，关注旧城更新与社区生活。作品常以路线为单位组织，配合手绘地图与口述访谈。她相信一座城市真正的信息藏在菜市场、修理铺和公交站里，因此很少拍摄宏大的航拍镜头。</p>
+            <div class="author-nums"><span><b>52</b>作品</span><span><b>27.9万</b>粉丝</span></div>
+            <div class="author-actions">
+              <button class="act author-btn" type="button" data-name="苏未" data-info="城市观察者，以步行路线记录旧城更新与社区生活，作品配手绘地图与口述访谈。">查看档案</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar" style="background:#8a5a33;">迟</div>
+          <div>
+            <h3>迟禾 <span class="role">手作博主</span></h3>
+            <div class="field">擅长领域：手作DIY · 兴趣同好 · 生活方式</div>
+            <p class="bio">从旧物改造到毛毡与木作，乐于展示不完美的过程。她的视频保留失败与返工，认为手作的意义在于过程本身。每期附材料清单与成本记录，方便观众在家复现，也常回复评论区的具体操作问题。</p>
+            <div class="author-nums"><span><b>68</b>作品</span><span><b>19.4万</b>粉丝</span></div>
+            <div class="author-actions">
+              <button class="act author-btn" type="button" data-name="迟禾" data-info="手作博主，专注旧物改造与木作，保留失败镜头并附材料清单与成本记录。">查看档案</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 analysis / M15 -->
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Insight · 关键词解析</div>
+          <h2>欧姜姓爰砚频是什么：一个视频品牌的定位与内容方法</h2>
+          <p>从名称、内容形态与社区机制三个层面，说明这个视频品牌为何值得持续关注。</p>
+        </div>
+      </div>
+      <div class="analysis">
+        <p class="lead">欧姜姓爰砚频并不是一个单一账号，而是一套围绕原创视频建立的品牌化内容体系。它同时承担三件事：生产高清正版影像、聚合垂直领域的长期创作者、为企业与个人提供可信赖的官方发布出口。理解这个品牌，可以从它的内容结构、生产方法与社区关系三个角度切入。</p>
+
+        <h3>一、内容结构：以“看得完”为第一标准</h3>
+        <p>欧姜姓爰砚频的视频内容大致分为四类：日常记录、教程干货、城市与在地观察、人物访谈。四类内容的共同点并非时长或题材，而是都能在一支视频内形成完整的表达闭环——有明确的开头、能被记住的细节、以及不依赖夸张情绪的结尾。平台在推荐机制上更看重完播率与收藏率，而非单纯的点击量，因此首页焦点位长期被节奏稳定、信息密度合理的作品占据。</p>
+        <p>以「一碗面的清晨」为例，全片 12 分钟没有一句旁白，却完整呈现了和面、醒面、擀面、煮面的全部步骤。观众在评论中讨论的是面粉筋度与揉面力度，而不是博主的个人生活。这种内容取向决定了欧姜姓爰砚频的观众群体相对稳定，愿意为具体知识停留，也愿意在评论区做补充交流，形成可持续的社区氛围。</p>
+
+        <h3>二、生产方法：把创作流程拆开讲清楚</h3>
+        <p>品牌长期坚持公开创作流程。教程类内容会先给出可执行的结论，再逐步拆解步骤，配套的字幕与图文讲义同步在官网发布；访谈类内容则在片尾附上完整拍摄清单与设备说明。对新手创作者而言，这种“拆开讲”的方式降低了入门门槛，也让平台的教程内容形成了可检索的知识库。</p>
+        <div class="duo">
+          <div class="box">
+            <h4>选题阶段</h4>
+            <p>优先选择有具体场景、可实地拍摄、能被验证的题目，避免空泛的概念讨论。</p>
+          </div>
+          <div class="box">
+            <h4>制作阶段</h4>
+            <p>控制设备数量，重视收音与环境声，剪辑上保留必要的停顿，让信息有落点。</p>
+          </div>
+          <div class="box">
+            <h4>发布阶段</h4>
+            <p>标题写清具体动作与对象，标签用于归类而非堆砌，封面保持单一视觉重点。</p>
+          </div>
+          <div class="box">
+            <h4>复盘阶段</h4>
+            <p>关注完播与收藏曲线，记录观众在评论中反复追问的问题，作为下一期的起点。</p>
+          </div>
+        </div>
+
+        <h3>三、社区关系：评论作为内容的延伸</h3>
+        <p>欧姜姓爰砚频把评论区视为内容的第二现场。平台上长期活跃的创作者大多会亲自回复技术性提问，例如布光距离、材料型号、拍摄地点是否可进入等。这种具体而克制的互动，使品牌获得了较为稳固的口碑。平台也据此调整了评论展示逻辑，将信息密度较高、带有补充价值的评论优先呈现，减少无意义刷屏对阅读的干扰。</p>
+        <p>与此同时，品牌在未成年人保护与版权规范上保持了明确的边界：所有上传内容需确认原创或已获授权，涉及他人肖像的片段必须取得同意，商业合作内容需在片头标注。这些规则看似增加了创作成本，实际上保护了整个内容生态的长期健康，也让“值得信赖”不只是一句口号，而是可以核对的行为准则。</p>
+
+        <h3>四、品牌外延：从内容到企业与创作者的双向服务</h3>
+        <p>对创作者，欧姜姓爰砚频提供稳定的分发、清晰的结算与阶段性的扶持计划；对企业，它提供官方发布窗口与内容共创服务，帮助企业用纪录片式的语言讲述产品与团队，而非简单的广告投放。这种双向服务让品牌在垂直领域保持了行业领先的位置，也使其内容生态具备持续的造血能力。未来一年，平台将继续扩充专题企划与创作者名录，把更多优质内容沉淀为可长期检索的资产。</p>
+
+        <div class="note">说明：本页所展示的视频数据、作者信息与专题进度均为品牌示例内容，用于说明欧姜姓爰砚频的内容组织方式；具体合作与投稿要求请以官方发布的最新说明为准。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 reviews -->
+  <section class="section alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Voice · 口碑评价</div>
+          <h2>欧姜姓爰砚频社区口碑：来自观众与创作者的真实反馈</h2>
+          <p>以下短评来自官网评论区与创作者回访，保留原始语气与长度差异。</p>
+        </div>
+      </div>
+      <div class="review-wrap">
+        <div class="review-list">
+          <article class="review">
+            <div class="review-head">
+              <span class="a-small" style="background:#ff7a3d;">沈</span>
+              <b>沈屿</b><span class="stars">★★★★★</span><span>2 天前</span>
+            </div>
+            <p>看「一碗面的清晨」的时候正好是早上六点，看完就下楼买了面粉。这种不解释、不煽情的记录方式很难得，希望以后多拍一些厨房里的长镜头。</p>
+            <span class="r-tag">日常记录</span>
+          </article>
+          <article class="review">
+            <div class="review-head">
+              <span class="a-small" style="background:#4b7bb5;">周</span>
+              <b>周知亦</b><span class="stars">★★★★☆</span><span>3 天前</span>
+            </div>
+            <p>教程类内容的信息量确实大，布光那一期我反复看了三遍做了笔记。唯一的建议是片尾的设备清单如果能做成图文版链接就更方便保存了。</p>
+            <span class="r-tag">教程干货</span>
+          </article>
+          <article class="review">
+            <div class="review-head">
+              <span class="a-small" style="background:#2f7d43;">阿</span>
+              <b>阿箬</b><span class="stars">★★★★★</span><span>4 天前</span>
+            </div>
+            <p>作为刚开始拍视频的人，最打动我的是他们愿意把返工和失败也放出来。看迟禾改毛衣那条，失败了两次还在笑，突然就没那么焦虑了。</p>
+            <span class="r-tag">创作心态</span>
+          </article>
+          <article class="review">
+            <div class="review-head">
+              <span class="a-small" style="background:#8a5a33;">老</span>
+              <b>老滕</b><span class="stars">★★★★☆</span><span>5 天前</span>
+            </div>
+            <p>城市那组片子拍得很克制，没有航拍大场面，反而把旧码头拍清楚了。我在那一带住了二十年，看到修表铺那集的时候有点感慨。</p>
+            <span class="r-tag">城市探索</span>
+          </article>
+          <article class="review">
+            <div class="review-head">
+              <span class="a-small" style="background:#7b5ea7;">何</span>
+              <b>何予安</b><span class="stars">★★★★★</span><span>6 天前</span>
+            </div>
+            <p>企业方视角说一句：我们做过一次内容共创，从脚本到分镜沟通都很顺，对方对画面质感的要求比我们还严格。成片上线后客户主动来问是哪家做的。</p>
+            <span class="r-tag">企业合作</span>
+          </article>
+          <article class="review">
+            <div class="review-head">
+              <span class="a-small" style="background:#c2553a;">小</span>
+              <b>小满</b><span class="stars">★★★★☆</span><span>1 周前</span>
+            </div>
+            <p>带孩子一起看了阳台植物观察那期，照着做了记录表，小朋友居然坚持了一周。希望能出一个可以打印的模板，家长会很需要。</p>
+            <span class="r-tag">亲子成长</span>
+          </article>
+        </div>
+
+        <aside class="score-panel" aria-label="平台口碑评分摘要">
+          <h3>社区评分摘要</h3>
+          <div class="score-big">4.8<small> / 5</small></div>
+          <p style="font-size:12.5px;color:#9fb3c7;margin-top:6px;">基于 3,214 条有效短评与回访记录</p>
+          <div class="score-bars">
+            <div class="score-bar"><span>内容质量</span><i><b style="width:96%"></b></i><span>96%</span></div>
+            <div class="score-bar"><span>画质体验</span><i><b style="width:93%"></b></i><span>93%</span></div>
+            <div class="score-bar"><span>社区氛围</span><i><b style="width:90%"></b></i><span>90%</span></div>
+            <div class="score-bar"><span>合作体验</span><i><b style="width:88%"></b></i><span>88%</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 news + partners + faq -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <div class="sec-head" style="margin-bottom:20px;">
+            <div>
+              <div class="kicker">Updates · 企业动态</div>
+              <h2>欧姜姓爰砚频企业动态与官方发布</h2>
+            </div>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <time datetime="2026-11-28">2026-11-28</time>
+              <div>
+                <h3>创作者扶持计划第二期开放报名</h3>
+                <p>面向坚持更新三个月以上的原创作者，提供流量扶持、设备借用与一对一内容诊断，报名截止 12 月 20 日。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <time datetime="2026-11-20">2026-11-20</time>
+              <div>
+                <h3>官网新增“创作幕后”栏目</h3>
+                <p>栏目收录脚本、分镜与剪辑过程记录，首期上线 8 支视频，配套图文讲义同步开放下载。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <time datetime="2026-11-12">2026-11-12</time>
+              <div>
+                <h3>内容版权规范更新说明</h3>
+                <p>进一步明确二创授权与肖像使用流程，新增素材来源声明入口，便于创作者在上传时完成合规确认。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <time datetime="2026-11-03">2026-11-03</time>
+              <div>
+                <h3>年度口碑报告发布</h3>
+                <p>基于全年评论与回访数据，梳理观众最关注的题材变化，报告全文可在官网资料区查阅。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec-head" style="margin-bottom:20px;">
+            <div>
+              <div class="kicker">Partners · 合作品牌</div>
+              <h2>携手长期伙伴共建内容生态</h2>
+            </div>
+          </div>
+          <div class="partner-wall">
+            <div class="partner"><i style="background:#ff7a3d;"></i>岸线影像器材</div>
+            <div class="partner"><i style="background:#4b7bb5;"></i>慢城书店</div>
+            <div class="partner"><i style="background:#2f7d43;"></i>禾间手作工坊</div>
+            <div class="partner"><i style="background:#7b5ea7;"></i>一白影像学院</div>
+            <div class="partner"><i style="background:#c2553a;"></i>旧码头咖啡</div>
+            <div class="partner"><i style="background:#b98a5b;"></i>砚声编辑部</div>
+          </div>
+          <div class="faq" id="faq" style="margin-top:26px;">
+            <details>
+              <summary>欧姜姓爰砚频的内容可以转载吗？</summary>
+              <p>官网发布的内容均标注版权状态，转载需获得作者与平台的书面授权，并在显著位置注明来源。二创需遵守平台发布的二创规范。</p>
+            </details>
+            <details>
+              <summary>投稿需要满足什么条件？</summary>
+              <p>需为原创或已获授权的视频，画质不低于 1080P，内容完整且有明确主题。首次投稿建议附一段简短的创作说明。</p>
+            </details>
+            <details>
+              <summary>如何申请创作者认证？</summary>
+              <p>在官网投稿入口提交账号信息与近三个月作品清单，审核周期通常为 5 个工作日，通过后可获得专属标识与扶持资格。</p>
+            </details>
+            <details>
+              <summary>企业合作有哪些形式？</summary>
+              <p>包括品牌纪录片、产品使用场景短片、内容共创与专题联合企划，具体方案可通过官网联系页面提交需求。</p>
+            </details>
+            <details>
+              <summary>视频数据多久更新一次？</summary>
+              <p>播放、点赞与收藏数据每天更新一次，榜单每周一重新排序，历史数据可在作者后台查看。</p>
+            </details>
+            <details>
+              <summary>遇到版权争议如何处理？</summary>
+              <p>可通过官网反馈入口提交材料，平台将在收到完整信息后 3 个工作日内响应，并视情况对相关内容进行临时下架。</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 cta / submit -->
+  <section class="section tight" id="submit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的作品上传到欧姜姓爰砚频官网</h2>
+          <p>无论是一支完整的短片，还是一次尚未成功的尝试，只要真实、具体、有细节，都值得被看见。提交作品后，编辑部会在 5 个工作日内给出反馈，优秀作品将进入焦点推荐与专题企划。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button class="btn btn-primary" type="button" id="submitBtn">立即投稿</button>
+          <button class="btn btn-ghost" type="button" id="reportBtn" style="background:transparent;border-color:rgba(255,255,255,.3);color:#e9f1f9;">意见反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6 5 L20 12 L6 19 Z" fill="#ff7a3d"/></svg>
+          </span>
+          <span>欧姜姓爰砚频<small>视频品牌官网</small></span>
+        </a>
+        <p>欧姜姓爰砚频官方网站，专注原创视频与创作者社区，持续运营高清正版内容，以真实记录连接企业与观众。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#analysis">关键词解析</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#submit">投稿入口</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#news">企业动态</a>
+        <a href="#news">合作品牌</a>
+        <a href="#top">品牌介绍</a>
+        <a href="#submit">意见反馈</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧姜姓爰砚频 官方网站 · 版权所有 · 持续运营中</span>
+      <span>品牌备案号：示例备 2026-000000 号 · 内容均为示例说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h3 id="modalTitle">提示</h3>
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 980){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* search with hint */
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var btn = document.getElementById('searchBtn');
+  var pool = [
+    ['一碗面的清晨','焦点 · 姜岸'],
+    ['采访机位布光','教程 · 陆一白'],
+    ['旧河道走一天','城市探索 · 苏未'],
+    ['旧毛衣改手提袋','手作 · 迟禾'],
+    ['冬日手作取暖器物','专题企划'],
+    ['创作者扶持计划','企业动态']
+  ];
+  function renderHint(kw){
+    var key = (kw || '').trim();
+    var list = key ? pool.filter(function(it){ return it[0].indexOf(key) > -1; }) : pool.slice(0,4);
+    if(!list.length){
+      hint.innerHTML = '<p>未找到相关条目，试试“布光”“城市”“手作”</p>';
+    }else{
+      hint.innerHTML = '<p>' + (key ? '匹配到 ' + list.length + ' 条结果' : '热门搜索') + '</p>' +
+        list.map(function(it){
+          return '<a href="#focus">' + it[0] + ' <span style="color:#8a99a8">· ' + it[1] + '</span></a>';
+        }).join('');
+    }
+    hint.classList.add('show');
+  }
+  input.addEventListener('focus', function(){ renderHint(input.value); });
+  input.addEventListener('input', function(){ renderHint(input.value); });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      renderHint(input.value);
+      showToast('已为你筛选相关视频');
+    }
+  });
+  btn.addEventListener('click', function(){
+    renderHint(input.value);
+    showToast('已为你筛选相关视频');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) hint.classList.remove('show');
+  });
+
+  /* like / save */
+  document.querySelectorAll('.like-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var numEl = b.querySelector('.like-num');
+      var base = parseInt(b.getAttribute('data-like'),10) || 0;
+      var on = b.classList.toggle('liked');
+      var val = on ? base + 1 : base;
+      numEl.textContent = val.toLocaleString('en-US');
+      showToast(on ? '已点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var on = b.classList.toggle('saved');
+      var t = b.querySelector('.save-text');
+      if(t) t.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏到你的片单' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var title = b.getAttribute('data-title') || '欧姜姓爰砚频';
+      var text = title + ' — 来自欧姜姓爰砚频官方网站';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制'); })
+          .catch(function(){ showToast('复制失败，请手动选择'); });
+      }else{
+        showToast('链接已复制');
+      }
+    });
+  });
+
+  /* comment modal */
+  document.querySelectorAll('.comment-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      openModal('写一条短评',
+        '<p>围绕这支视频的具体内容展开，你的补充会成为其他观众的参考。</p>' +
+        '<textarea rows="4" placeholder="例如：第 3 分钟那段揉面手法很实用……"></textarea>' +
+        '<button class="btn btn-primary" type="button" id="sendComment">发布短评</button>');
+      var s = document.getElementById('sendComment');
+      if(s) s.addEventListener('click', function(){ closeModal(); showToast('短评已发布，感谢补充'); });
+    });
+  });
+
+  /* author modal */
+  document.querySelectorAll('.author-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var name = b.getAttribute('data-name');
+      var info = b.getAttribute('data-info');
+      openModal(name + ' · 作者档案',
+        '<p>' + info + '</p>' +
+        '<p style="margin-top:10px;color:#6b7a8c;">更新频率稳定，作品在欧姜姓爰砚频官网可高清观看，长期参与社区答疑。</p>' +
+        '<button class="btn btn-primary" type="button" id="followAuthor">关注该作者</button>');
+      var f = document.getElementById('followAuthor');
+      if(f) f.addEventListener('click', function(){ closeModal(); showToast('已关注 ' + name); });
+    });
+  });
+
+  /* share */
+  document.querySelectorAll('.share-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.getAttribute('data-title') || '欧姜姓爰砚频';
+      openModal('分享这支视频',
+        '<p>' + t + '</p>' +
+        '<div class="share-row">' +
+        '<button class="btn btn-ghost" type="button" data-s="微信">微信</button>' +
+        '<button class="btn btn-ghost" type="button" data-s="微博">微博</button>' +
+        '<button class="btn btn-ghost" type="button" data-s="QQ">QQ</button>' +
+        '</div>');
+      document.querySelectorAll('[data-s]').forEach(function(sb){
+        sb.addEventListener('click', function(){ closeModal(); showToast('已生成分享入口：' + sb.getAttribute('data-s')); });
+      });
+    });
+  });
+
+  /* submit / report */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '<p>请填写作品基本信息，编辑部将在 5 个工作日内反馈。</p>' +
+      '<input type="text" placeholder="作品标题">' +
+      '<input type="text" placeholder="作者昵称 / 联系方式">' +
+      '<textarea rows="3" placeholder="一句话说明这支视频想表达什么"></textarea>' +
+      '<button class="btn btn-primary" type="button" id="submitOk">提交作品</button>');
+    var ok = document.getElementById('submitOk');
+    if(ok) ok.addEventListener('click', function(){ closeModal(); showToast('提交成功，请留意反馈通知'); });
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('意见反馈',
+      '<p>遇到内容问题或有改进建议，可以在这里告诉我们。</p>' +
+      '<textarea rows="3" placeholder="请描述具体问题或建议"></textarea>' +
+      '<button class="btn btn-primary" type="button" id="reportOk">提交反馈</button>');
+    var r = document.getElementById('reportOk');
+    if(r) r.addEventListener('click', function(){ closeModal(); showToast('反馈已收到，感谢你的帮助'); });
+  });
+
+  /* modal helpers */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  var mClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    mTitle.textContent = title;
+    mBody.innerHTML = html;
+    mask.classList.add('open');
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  mClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* nav active state */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 160;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    links.forEach(function(a, i){ a.style.color = i === idx ? '#e85f22' : ''; });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+                </html>
